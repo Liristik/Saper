@@ -1,0 +1,31 @@
+#
+!saper.cpp cctype cerrno clocale cstdint cstdio cstdlib ctime ctype.h cwchar cwctype errno.h exception graphics.h initializer_list ios iosfwd iostream istream keys_n_colors.h limits limits.h locale.h new ostream signal.h stddef.h stdexcept stdint.h stdio.h stdlib.h streambuf string string_view system_error time.h type_traits typeinfo wchar.h wctype.h #<#>
+draw_pole(int a, int b) -> void #<saper.cpp>
+game() -> void #<saper.cpp>
+img : IMAGE* #<saper.cpp>
+img1 : IMAGE* #<saper.cpp>
+img10 : IMAGE* #<saper.cpp>
+img11 : IMAGE* #<saper.cpp>
+img12 : IMAGE* #<saper.cpp>
+img13 : IMAGE* #<saper.cpp>
+img14 : IMAGE* #<saper.cpp>
+img15 : IMAGE* #<saper.cpp>
+img16 : IMAGE* #<saper.cpp>
+img17 : IMAGE* #<saper.cpp>
+img18 : IMAGE* #<saper.cpp>
+img19 : IMAGE* #<saper.cpp>
+img2 : IMAGE* #<saper.cpp>
+img20 : IMAGE* #<saper.cpp>
+img21 : IMAGE* #<saper.cpp>
+img22 : IMAGE* #<saper.cpp>
+img23 : IMAGE* #<saper.cpp>
+img3 : IMAGE* #<saper.cpp>
+img4 : IMAGE* #<saper.cpp>
+img5 : IMAGE* #<saper.cpp>
+img6 : IMAGE* #<saper.cpp>
+img7 : IMAGE* #<saper.cpp>
+img8 : IMAGE* #<saper.cpp>
+img9 : IMAGE* #<saper.cpp>
+main() -> int #<saper.cpp>
+pole : int[][] #<saper.cpp>
+yach : intflag=0;int[][] #<saper.cpp>
